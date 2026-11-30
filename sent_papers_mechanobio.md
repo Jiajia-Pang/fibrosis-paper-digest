@@ -141,3 +141,13 @@
 - **标题**：Matrix stiffness regulates profibrotic fibroblast differentiation and fibrotic niche activation in systemic sclerosis
   **DOI**：10.1016/j.ard.2025.05.016
   **期刊**：Annals of the Rheumatic Diseases（2025-11，Epub 2025-06-26）
+
+## 2026-11-30
+
+- **标题**：Mechanotransduction and Biophysical Regulation of Fibroblast Plasticity Under Prolonged Shear Stress
+  **DOI**：10.1091/mbc.E25-03-0141
+  **期刊**：Molecular Biology of the Cell（2026-11-25，Epub ahead of print）
+
+- **标题**：Mechanical gating of tendon fibrogenic transcription in systemic sclerosis
+  **DOI**：10.1038/s41467-026-70395-2
+  **期刊**：Nature Communications（2026-03-13）
