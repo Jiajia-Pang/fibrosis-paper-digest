@@ -204,7 +204,7 @@
 | alveolar fibroelastosis (AFE) | 医学术语 | 1 | 2026-10-02 |
 | alveolar myofibroblast (AMF) | 生物学术语 | 1 | 2026-10-02 |
 | alveologenesis | 生物学术语 | 1 | 2026-10-02 |
-| ameliorate | 学术通用表达 | 4 | 2026-11-18 |
+| ameliorate | 学术通用表达 | 5 | 2026-12-02 |
 | anagen | 医学术语 | 1 | 2026-11-06 |
 | analogous | 学术通用表达 | 1 | 2026-10-14 |
 | angiogenic fibroblast (AF) | 生物学术语 | 1 | 2026-11-06 |
@@ -217,7 +217,7 @@
 | at least in part | 学术通用表达 | 1 | 2026-11-04 |
 | atomic force microscopy (AFM) | 实验技术与方法 | 2 | 2026-11-06 |
 | atopic dermatitis | 医学术语 | 1 | 2026-09-18 |
-| attenuate | 学术通用表达 | 21 | 2026-11-20 |
+| attenuate | 学术通用表达 | 22 | 2026-12-02 |
 | augment | 学术通用表达 | 2 | 2026-11-11 |
 | autoimmunity | 医学术语 | 1 | 2026-11-18 |
 | avidly | 学术通用表达 | 1 | 2026-09-16 |
@@ -299,7 +299,7 @@
 | collagen homeostasis | 生物学术语 | 1 | 2026-10-23 |
 | collagen production | 生物学术语 | 1 | 2026-11-13 |
 | collagen synthesis | 生物学术语 | 1 | 2026-11-04 |
-| collectively | 学术通用表达 | 4 | 2026-11-13 |
+| collectively | 学术通用表达 | 5 | 2026-12-02 |
 | colony-forming unit-fibroblast (CFU-F) assay | 实验技术与方法 | 1 | 2026-10-14 |
 | comparably | 学术通用表达 | 1 | 2026-11-18 |
 | compensatory | 学术通用表达 | 1 | 2026-09-11 |
@@ -412,11 +412,11 @@
 | epithelial-mesenchymal transition (EMT) | 生物学术语 | 4 | 2026-11-06 |
 | establish causal relationships | 学术通用表达 | 1 | 2026-09-25 |
 | evolutionarily conserved | 学术通用表达 | 1 | 2026-09-18 |
-| exacerbate | 学术通用表达 | 3 | 2026-10-14 |
+| exacerbate | 学术通用表达 | 4 | 2026-12-02 |
 | exploratory | 学术通用表达 | 2 | 2026-11-27 |
 | extracellular acidification rate (ECAR) | 生物学术语 | 1 | 2026-10-07 |
 | extracellular domain (ECD) | 生物学术语 | 2 | 2026-09-18 |
-| extracellular matrix (ECM) | 生物学术语 | 24 | 2026-11-27 |
+| extracellular matrix (ECM) | 生物学术语 | 25 | 2026-12-02 |
 | extracellular matrix (ECM) deposition | 生物学术语 | 1 | 2026-11-13 |
 | extracellular matrix remodeling | 生物学术语 | 1 | 2026-11-13 |
 | facilitate | 学术通用表达 | 2 | 2026-11-13 |
@@ -518,7 +518,7 @@
 | immune-stromal crosstalk | 生物学术语 | 1 | 2026-10-30 |
 | immune-stromal interaction | 生物学术语 | 1 | 2026-10-07 |
 | immunoblotting (Western blot) | 实验技术与方法 | 2 | 2026-09-18 |
-| immunofluorescence (IF) | 实验技术与方法 | 5 | 2026-10-28 |
+| immunofluorescence (IF) | 实验技术与方法 | 6 | 2026-12-02 |
 | immunofluorescence (IF) co-staining | 实验技术与方法 | 1 | 2026-11-06 |
 | immunofluorescence staining | 实验技术与方法 | 2 | 2026-09-30 |
 | immunoglobulin G (IgG) autoantibody | 生物学术语 | 1 | 2026-11-18 |
@@ -560,7 +560,7 @@
 | keloid | 医学术语 | 5 | 2026-11-20 |
 | keratinocyte | 生物学术语 | 1 | 2026-10-30 |
 | keratinocyte growth factor (KGF) | 医学术语 | 1 | 2026-09-18 |
-| knockdown | 实验技术与方法 | 3 | 2026-09-16 |
+| knockdown | 实验技术与方法 | 4 | 2026-12-02 |
 | lactylation | 生物学术语 | 2 | 2026-10-07 |
 | laminectomy | 医学术语 | 1 | 2026-10-09 |
 | laminin subunit alpha 5 (LAMA5) | 生物学术语 | 1 | 2026-09-18 |
@@ -652,8 +652,8 @@
 | muscle biopsy | 实验技术与方法 | 1 | 2026-11-25 |
 | muscle fibre necrosis | 医学术语 | 1 | 2026-11-25 |
 | myeloperoxidase (MPO) | 生物学术语 | 1 | 2026-09-09 |
-| myocardial infarction (MI) | 医学术语 | 7 | 2026-11-27 |
-| myofibroblast | 生物学术语 | 23 | 2026-11-27 |
+| myocardial infarction (MI) | 医学术语 | 8 | 2026-12-02 |
+| myofibroblast | 生物学术语 | 24 | 2026-12-02 |
 | myofibroblast activation | 生物学术语 | 2 | 2026-10-09 |
 | myofibroblast differentiation | 生物学术语 | 1 | 2026-11-11 |
 | myofibroblast foci | 生物学术语 | 1 | 2026-10-02 |
@@ -673,7 +673,7 @@
 | nominate | 学术通用表达 | 2 | 2026-09-25 |
 | noncanonical Wnt/EMT pathway | 生物学术语 | 1 | 2026-11-06 |
 | normalize | 学术通用表达 | 1 | 2026-10-23 |
-| notably | 学术通用表达 | 2 | 2026-09-18 |
+| notably | 学术通用表达 | 3 | 2026-12-02 |
 | nuclear YAP localization | 生物学术语 | 1 | 2026-09-09 |
 | nuclear YAP translocation | 生物学术语 | 1 | 2026-10-16 |
 | nuclear scaffold | 生物学术语 | 1 | 2026-09-04 |
@@ -814,7 +814,7 @@
 | scanning electron microscope (SEM) | 实验技术与方法 | 1 | 2026-10-14 |
 | scar contracture | 医学术语 | 1 | 2026-09-30 |
 | scar elevation index | 医学术语 | 1 | 2026-11-20 |
-| scar formation | 医学术语 | 2 | 2026-11-20 |
+| scar formation | 医学术语 | 3 | 2026-12-02 |
 | scratch wound assay | 实验技术与方法 | 1 | 2026-09-02 |
 | second harmonic generation (SHG) two-photon microscopy | 实验技术与方法 | 2 | 2026-10-23 |
 | secondary crest myofibroblast (SCMF) | 生物学术语 | 1 | 2026-10-02 |
@@ -833,7 +833,7 @@
 | shRNA-mediated knockdown | 实验技术与方法 | 1 | 2026-09-23 |
 | siRNA knockdown | 实验技术与方法 | 4 | 2026-10-16 |
 | siRNA-mediated knockdown | 实验技术与方法 | 4 | 2026-11-04 |
-| single-cell RNA sequencing (scRNA-seq) | 实验技术与方法 | 19 | 2026-11-11 |
+| single-cell RNA sequencing (scRNA-seq) | 实验技术与方法 | 20 | 2026-12-02 |
 | single-cell transcriptomics | 实验技术与方法 | 3 | 2026-11-13 |
 | single-nucleus RNA sequencing (snRNA-seq) | 生物学术语 | 7 | 2026-11-27 |
 | single-sample gene set enrichment analysis (ssGSEA) | 实验技术与方法 | 1 | 2026-10-28 |
@@ -843,7 +843,7 @@
 | SLC7A11/GPX4 axis | 生物学术语 | 1 | 2026-11-20 |
 | soft-tissue implant | 医学术语 | 1 | 2026-09-09 |
 | soluble Pd-l2 (programmed death-ligand 2) | 生物学术语 | 1 | 2026-11-18 |
-| spatial transcriptomics | 实验技术与方法 | 12 | 2026-11-27 |
+| spatial transcriptomics | 实验技术与方法 | 13 | 2026-12-02 |
 | spatially confined | 学术通用表达 | 1 | 2026-11-13 |
 | spatiotemporal | 学术通用表达 | 1 | 2026-10-16 |
 | spinal cord injury (SCI) | 医学术语 | 1 | 2026-10-09 |
@@ -936,7 +936,7 @@
 | vascular endothelial cell | 生物学术语 | 1 | 2026-09-18 |
 | vascular integrity | 医学术语 | 1 | 2026-11-11 |
 | vascular smooth muscle cell (VSMC) | 生物学术语 | 2 | 2026-09-16 |
-| ventricular remodeling | 医学术语 | 1 | 2026-09-18 |
+| ventricular remodeling | 医学术语 | 2 | 2026-12-02 |
 | ventricular rupture | 医学术语 | 1 | 2026-11-11 |
 | vimentin | 生物学术语 | 3 | 2026-10-16 |
 | vinculin | 生物学术语 | 2 | 2026-11-27 |
@@ -979,3 +979,22 @@
 | deconvolution (spatial deconvolution) | 实验技术与方法 | 1 | 2026-11-27 |
 | resident fibroblast state | 生物学术语 | 1 | 2026-11-27 |
 | matrifibrocyte | 生物学术语 | 1 | 2026-11-27 |
+| proliferative phase | 医学术语 | 1 | 2026-12-02 |
+| type 2 diabetes mellitus (T2DM) | 医学术语 | 1 | 2026-12-02 |
+| insulin resistance | 医学术语 | 1 | 2026-12-02 |
+| skeletal muscle fibrosis | 医学术语 | 1 | 2026-12-02 |
+| ferritin heavy chain (Fth1) | 生物学术语 | 1 | 2026-12-02 |
+| labile iron pool (LIP) | 生物学术语 | 1 | 2026-12-02 |
+| iron homeostasis | 生物学术语 | 1 | 2026-12-02 |
+| FoxO1 | 生物学术语 | 1 | 2026-12-02 |
+| fibro-adipogenic progenitor (FAP) | 生物学术语 | 1 | 2026-12-02 |
+| CD90 (Thy-1) | 生物学术语 | 1 | 2026-12-02 |
+| asymmetric cell division (ACD) | 生物学术语 | 1 | 2026-12-02 |
+| TET2 | 生物学术语 | 1 | 2026-12-02 |
+| 5-hydroxymethylcytosine (5hmC) | 生物学术语 | 1 | 2026-12-02 |
+| alpha-ketoglutarate (α-KG) | 生物学术语 | 1 | 2026-12-02 |
+| L-2-hydroxyglutarate (L-2HG) | 生物学术语 | 1 | 2026-12-02 |
+| single-cell trajectory analysis | 实验技术与方法 | 1 | 2026-12-02 |
+| iron chelation | 实验技术与方法 | 1 | 2026-12-02 |
+| LC-MS (liquid chromatography-mass spectrometry) | 实验技术与方法 | 1 | 2026-12-02 |
+| restore | 学术通用表达 | 1 | 2026-12-02 |
