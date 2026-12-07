@@ -151,3 +151,13 @@
 - **标题**：Mechanical gating of tendon fibrogenic transcription in systemic sclerosis
   **DOI**：10.1038/s41467-026-70395-2
   **期刊**：Nature Communications（2026-03-13）
+
+## 2026-12-07
+
+- **标题**：Matrix Viscoelasticity Regulates Dermal Fibroblast Activation in a Three-Dimensional Fibrillar Microenvironment
+  **DOI**：10.1007/s12195-026-00918-w
+  **期刊**：Cellular and Molecular Bioengineering（2026-12，Epub 2026-06-27）
+
+- **标题**：Physical continuity at biomaterial-ECM interfaces is associated with reduced fibroblast activation and NF-κB signaling
+  **DOI**：10.1016/j.biomaterials.2026.124402
+  **期刊**：Biomaterials（2026-12，Epub 2026-06-21）
