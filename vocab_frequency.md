@@ -4,9 +4,7 @@
 
 | 英文词汇 | 类别 | 累计出现次数 | 最近出现日期 |
 |---|---|---|---|
-| "collapsed" fibroblast morphology | 生物学术语 | 1 | 2026-10-23 |
-| "eat-me"/"don't-eat-me" signal | 生物学术语 | 1 | 2026-10-28 |
-| "outside-in" adaptation | 学术通用表达 | 1 | 2026-10-23 |
+| β1 integrin | 生物学术语 | 1 | 2026-09-09 |
 | 1-methylnicotinamide (1-MNA) | 生物学术语 | 1 | 2026-09-11 |
 | 10x Chromium single-cell platform | 实验技术与方法 | 1 | 2026-11-06 |
 | 10x Genomics platform | 实验技术与方法 | 1 | 2026-09-18 |
@@ -87,7 +85,7 @@
 | binding free energy | 生物学术语 | 1 | 2026-10-14 |
 | biophysical | 生物学术语 | 1 | 2026-11-27 |
 | bisubstrate inhibitor | 实验技术与方法 | 1 | 2026-09-11 |
-| bleomycin (BLM) instillation model | 实验技术与方法 | 5 | 2026-11-13 |
+| bleomycin (BLM) instillation model | 实验技术与方法 | 6 | 2026-12-11 |
 | bleomycin-induced skin fibrosis | 医学术语 | 2 | 2026-11-04 |
 | blocking antibody | 实验技术与方法 | 1 | 2026-10-23 |
 | blood urea nitrogen (BUN) | 医学术语 | 1 | 2026-10-23 |
@@ -185,6 +183,7 @@
 | collagen homeostasis | 生物学术语 | 1 | 2026-10-23 |
 | collagen production | 生物学术语 | 1 | 2026-11-13 |
 | collagen synthesis | 生物学术语 | 1 | 2026-11-04 |
+| "collapsed" fibroblast morphology | 生物学术语 | 1 | 2026-10-23 |
 | collectively | 学术通用表达 | 5 | 2026-12-02 |
 | colony-forming unit-fibroblast (CFU-F) assay | 实验技术与方法 | 1 | 2026-10-14 |
 | comparably | 学术通用表达 | 1 | 2026-11-18 |
@@ -238,6 +237,7 @@
 | Cutometer | 实验技术与方法 | 1 | 2026-09-18 |
 | CXCL12⁺ fibroblast | 生物学术语 | 1 | 2026-11-13 |
 | cytokine array | 实验技术与方法 | 1 | 2026-10-23 |
+| cytoplasmic retention | 生物学术语 | 1 | 2026-12-11 |
 | cytoskeletal remodeling | 生物学术语 | 3 | 2026-11-27 |
 | db/db mouse model | 实验技术与方法 | 1 | 2026-11-06 |
 | deadhesion | 生物学术语 | 1 | 2026-11-27 |
@@ -294,6 +294,7 @@
 | durotaxis assay | 实验技术与方法 | 1 | 2026-10-16 |
 | dynamic light scattering (DLS) | 实验技术与方法 | 1 | 2026-10-21 |
 | dysregulation | 学术通用表达 | 1 | 2026-10-28 |
+| "eat-me"/"don't-eat-me" signal | 生物学术语 | 1 | 2026-10-28 |
 | echocardiography (ejection fraction/fractional shortening) | 实验技术与方法 | 4 | 2026-10-30 |
 | ECM homeostasis | 生物学术语 | 2 | 2026-11-04 |
 | EdU assay | 实验技术与方法 | 1 | 2026-11-20 |
@@ -330,7 +331,7 @@
 | exploratory | 学术通用表达 | 2 | 2026-11-27 |
 | extracellular acidification rate (ECAR) | 生物学术语 | 1 | 2026-10-07 |
 | extracellular domain (ECD) | 生物学术语 | 2 | 2026-09-18 |
-| extracellular matrix (ECM) | 生物学术语 | 25 | 2026-12-02 |
+| extracellular matrix (ECM) | 生物学术语 | 26 | 2026-12-11 |
 | extracellular matrix (ECM) deposition | 生物学术语 | 1 | 2026-11-13 |
 | extracellular matrix remodeling | 生物学术语 | 1 | 2026-11-13 |
 | F-actin stress fiber | 生物学术语 | 3 | 2026-11-27 |
@@ -356,6 +357,7 @@
 | fibroblast heterogeneity | 生物学术语 | 9 | 2026-12-09 |
 | fibroblast spreading | 生物学术语 | 1 | 2026-10-23 |
 | fibroblast subpopulation | 生物学术语 | 1 | 2026-11-18 |
+| fibroblast-like phenotype | 生物学术语 | 1 | 2026-12-11 |
 | fibroblast-like transcriptional program | 生物学术语 | 1 | 2026-10-09 |
 | fibroblast-specific deletion | 实验技术与方法 | 1 | 2026-11-13 |
 | fibroblast-specific depletion | 实验技术与方法 | 1 | 2026-11-11 |
@@ -381,7 +383,7 @@
 | flow-activated nuclei sorting (FANS) | 实验技术与方法 | 1 | 2026-10-02 |
 | fluorescence-activated cell sorting (FACS) | 实验技术与方法 | 5 | 2026-11-11 |
 | focal adhesion (FA) | 生物学术语 | 3 | 2026-11-27 |
-| focal adhesion kinase (FAK) | 生物学术语 | 5 | 2026-12-09 |
+| focal adhesion kinase (FAK) | 生物学术语 | 6 | 2026-12-11 |
 | focal adhesion maturation | 生物学术语 | 1 | 2026-09-30 |
 | forced vital capacity (FVC) | 医学术语 | 1 | 2026-12-09 |
 | foreign body response | 医学术语 | 1 | 2026-09-09 |
@@ -403,6 +405,7 @@
 | glycolytic signature | 生物学术语 | 1 | 2026-09-02 |
 | glycosaminoglycan (GAG) | 生物学术语 | 1 | 2026-09-23 |
 | granulation tissue | 医学术语 | 2 | 2026-11-06 |
+| GsMTx4 | 实验技术与方法 | 1 | 2026-12-11 |
 | H3K27ac (histone H3 lysine 27 acetylation) | 生物学术语 | 3 | 2026-11-13 |
 | H3K27me3 (histone H3 lysine 27 trimethylation) | 生物学术语 | 2 | 2026-09-30 |
 | H3K4me3 (histone H3 lysine 4 trimethylation) | 生物学术语 | 1 | 2026-09-30 |
@@ -422,6 +425,7 @@
 | high-content imaging | 实验技术与方法 | 1 | 2026-09-16 |
 | high-throughput siRNA screening | 实验技术与方法 | 1 | 2026-10-16 |
 | highlight | 学术通用表达 | 1 | 2026-11-18 |
+| hijack | 学术通用表达 | 1 | 2026-12-11 |
 | hinder | 学术通用表达 | 1 | 2026-11-18 |
 | Hippo signalling pathway / YAP (Yes-associated protein 1) | 生物学术语 | 3 | 2026-10-16 |
 | histological analysis | 实验技术与方法 | 1 | 2026-11-13 |
@@ -456,12 +460,13 @@
 | immune-mediated necrotising myopathy (IMNM) | 医学术语 | 1 | 2026-11-25 |
 | immune-stromal crosstalk | 生物学术语 | 1 | 2026-10-30 |
 | immune-stromal interaction | 生物学术语 | 1 | 2026-10-07 |
-| immunoblotting (Western blot) | 实验技术与方法 | 2 | 2026-09-18 |
+| immunoblotting (Western blot) | 实验技术与方法 | 3 | 2026-12-11 |
 | immunofluorescence (IF) | 实验技术与方法 | 6 | 2026-12-02 |
 | immunofluorescence (IF) co-staining | 实验技术与方法 | 1 | 2026-11-06 |
-| immunofluorescence staining | 实验技术与方法 | 2 | 2026-09-30 |
+| immunofluorescence staining | 实验技术与方法 | 3 | 2026-12-11 |
 | immunoglobulin G (IgG) autoantibody | 生物学术语 | 1 | 2026-11-18 |
 | immunohistochemistry (IHC) | 实验技术与方法 | 4 | 2026-11-20 |
+| immunomodulatory | 医学术语 | 1 | 2026-12-11 |
 | immunostaining | 实验技术与方法 | 1 | 2026-11-11 |
 | impair | 学术通用表达 | 1 | 2026-11-04 |
 | impede | 学术通用表达 | 1 | 2026-10-09 |
@@ -480,6 +485,7 @@
 | insulin-like growth factor 1 (IGF1) | 生物学术语 | 1 | 2026-10-14 |
 | integrin alpha 11 (ITGA11) | 生物学术语 | 1 | 2026-09-14 |
 | integrin αvβ6 | 生物学术语 | 1 | 2026-10-02 |
+| integrin β1 | 生物学术语 | 1 | 2026-12-11 |
 | interferon response | 生物学术语 | 1 | 2026-11-25 |
 | interferon-γ (IFNγ) | 生物学术语 | 1 | 2026-10-30 |
 | interplay | 学术通用表达 | 3 | 2026-12-09 |
@@ -548,6 +554,7 @@
 | lung adenocarcinoma | 医学术语 | 1 | 2026-09-16 |
 | lupus nephritis (LN) | 医学术语 | 1 | 2026-09-02 |
 | lymphoid cell | 生物学术语 | 1 | 2026-11-13 |
+| lysosomal degradation | 生物学术语 | 1 | 2026-12-11 |
 | lysyl oxidase | 生物学术语 | 1 | 2026-11-06 |
 | macromolecular crowding assay | 实验技术与方法 | 2 | 2026-10-16 |
 | macrophage infiltrate | 生物学术语 | 1 | 2026-11-25 |
@@ -561,11 +568,13 @@
 | matrifibrocyte | 生物学术语 | 1 | 2026-11-27 |
 | matrisome | 生物学术语 | 4 | 2026-11-27 |
 | matrix stiffening | 生物学术语 | 2 | 2026-11-11 |
-| matrix stiffness | 生物学术语 | 1 | 2026-12-09 |
+| matrix stiffness | 生物学术语 | 2 | 2026-12-11 |
 | mean linear intercept | 实验技术与方法 | 1 | 2026-10-02 |
 | mean squared displacement (MSD) | 实验技术与方法 | 1 | 2026-11-27 |
-| mechanical memory | 生物学术语 | 1 | 2026-09-25 |
+| mechanical memory | 生物学术语 | 2 | 2026-12-11 |
+| mechanical priming | 实验技术与方法 | 1 | 2026-12-11 |
 | mechanistically | 学术通用表达 | 4 | 2026-11-13 |
+| mechano-fibrotic circuit | 生物学术语 | 1 | 2026-12-11 |
 | mechano-therapeutic strategy | 医学术语 | 1 | 2026-11-27 |
 | mechano-therapeutic target | 学术通用表达 | 1 | 2026-11-11 |
 | mechanoactivation | 生物学术语 | 1 | 2026-10-16 |
@@ -573,7 +582,7 @@
 | mechanoreceptor | 生物学术语 | 1 | 2026-11-18 |
 | mechanoreciprocity | 生物学术语 | 1 | 2026-09-04 |
 | mechanosensing pathway | 生物学术语 | 1 | 2026-11-11 |
-| mechanosensitive ion channel | 生物学术语 | 1 | 2026-09-30 |
+| mechanosensitive ion channel | 生物学术语 | 2 | 2026-12-11 |
 | mechanosensitive protein | 生物学术语 | 1 | 2026-10-23 |
 | mechanotransduction | 生物学术语 | 6 | 2026-12-09 |
 | mediator | 学术通用表达 | 1 | 2026-11-11 |
@@ -583,7 +592,7 @@
 | mesenchymal fibroblast | 生物学术语 | 1 | 2026-10-21 |
 | mesenchymal identity | 生物学术语 | 1 | 2026-09-04 |
 | mesenchymal stem cell (MSC) | 生物学术语 | 1 | 2026-10-14 |
-| mesenchymal stromal cell (MSC) | 生物学术语 | 2 | 2026-10-28 |
+| mesenchymal stromal cell (MSC) | 生物学术语 | 3 | 2026-12-11 |
 | metabolic flux profiling | 实验技术与方法 | 1 | 2026-09-02 |
 | metabolic reprogramming | 生物学术语 | 2 | 2026-10-28 |
 | metabolomic profiling | 实验技术与方法 | 1 | 2026-11-04 |
@@ -635,6 +644,7 @@
 | neprilysin | 生物学术语 | 1 | 2026-11-27 |
 | neuroimmune signaling | 生物学术语 | 1 | 2026-11-18 |
 | neuropeptide | 生物学术语 | 1 | 2026-11-18 |
+| neuroprotective | 医学术语 | 1 | 2026-12-11 |
 | neurotrophic factor | 生物学术语 | 1 | 2026-11-18 |
 | neutralizing antibody | 实验技术与方法 | 1 | 2026-09-02 |
 | neutrophil-like macrophage | 生物学术语 | 1 | 2026-11-18 |
@@ -676,6 +686,7 @@
 | osteogenic/chondrogenic differentiation | 生物学术语 | 1 | 2026-10-14 |
 | osteoglycin (OGN) | 生物学术语 | 1 | 2026-11-18 |
 | osteopontin (SPP1) | 生物学术语 | 2 | 2026-10-09 |
+| "outside-in" adaptation | 学术通用表达 | 1 | 2026-10-23 |
 | ovarian reserve | 医学术语 | 1 | 2026-11-18 |
 | overwhelm | 学术通用表达 | 1 | 2026-11-06 |
 | oxidative phosphorylation (OXPHOS) | 生物学术语 | 1 | 2026-10-07 |
@@ -716,6 +727,7 @@
 | photopolymerization | 实验技术与方法 | 1 | 2026-10-14 |
 | PI16+ progenitor-like fibroblast | 生物学术语 | 1 | 2026-12-09 |
 | picrosirius red staining | 实验技术与方法 | 4 | 2026-11-18 |
+| PIEZO1 (piezo-type mechanosensitive ion channel component 1) | 生物学术语 | 1 | 2026-12-11 |
 | pioneer transcription factor | 生物学术语 | 1 | 2026-09-25 |
 | PIP4K2C (phosphatidylinositol 5-phosphate 4-kinase type 2γ) | 生物学术语 | 1 | 2026-09-23 |
 | pirfenidone | 医学术语 | 3 | 2026-11-27 |
@@ -790,6 +802,7 @@
 | redirect | 学术通用表达 | 1 | 2026-10-14 |
 | reductive mitochondrial metabolism | 生物学术语 | 1 | 2026-09-30 |
 | redundant | 学术通用表达 | 1 | 2026-09-16 |
+| refractory | 学术通用表达 | 1 | 2026-12-11 |
 | regulatory T cell (Treg) | 生物学术语 | 1 | 2026-09-16 |
 | reinforce | 学术通用表达 | 1 | 2026-09-23 |
 | renal fibroblast | 生物学术语 | 1 | 2026-10-23 |
@@ -804,13 +817,14 @@
 | restrictive allograft syndrome (RAS) | 医学术语 | 1 | 2026-10-02 |
 | reticular dermal fibroblast | 生物学术语 | 1 | 2026-11-06 |
 | reticular fibroblast | 生物学术语 | 4 | 2026-11-20 |
+| revitalize | 学术通用表达 | 1 | 2026-12-11 |
 | rheological analysis (storage/loss modulus) | 实验技术与方法 | 1 | 2026-10-21 |
 | rheumatic valvular disease | 医学术语 | 1 | 2026-09-16 |
 | Rho GTPase | 生物学术语 | 1 | 2026-09-16 |
 | RhoA/ROCK/myosin II axis | 生物学术语 | 1 | 2026-09-30 |
 | RNA FISH | 实验技术与方法 | 1 | 2026-09-11 |
 | RNA in situ hybridization (RNA-ISH) | 实验技术与方法 | 1 | 2026-10-02 |
-| RNA sequencing (RNA-seq) | 实验技术与方法 | 1 | 2026-12-09 |
+| RNA sequencing (RNA-seq) | 实验技术与方法 | 2 | 2026-12-11 |
 | RNA velocity analysis | 实验技术与方法 | 1 | 2026-09-18 |
 | RNA-binding protein (RBP) | 生物学术语 | 1 | 2026-09-04 |
 | robustness | 学术通用表达 | 2 | 2026-11-27 |
@@ -857,7 +871,7 @@
 | single-sample gene set enrichment analysis (ssGSEA) | 实验技术与方法 | 1 | 2026-10-28 |
 | Sircol collagen assay | 实验技术与方法 | 1 | 2026-09-14 |
 | Sirius red staining | 实验技术与方法 | 4 | 2026-11-27 |
-| siRNA knockdown | 实验技术与方法 | 4 | 2026-10-16 |
+| siRNA knockdown | 实验技术与方法 | 5 | 2026-12-11 |
 | siRNA-mediated knockdown | 实验技术与方法 | 4 | 2026-11-04 |
 | SIRT1 (silent information regulator 1) | 生物学术语 | 1 | 2026-10-21 |
 | site-directed mutagenesis | 实验技术与方法 | 1 | 2026-09-14 |
@@ -866,10 +880,12 @@
 | skin atlas | 生物学术语 | 1 | 2026-11-25 |
 | SLC7A11/GPX4 axis | 生物学术语 | 1 | 2026-11-20 |
 | Slingshot (trajectory inference tool) | 实验技术与方法 | 1 | 2026-12-09 |
+| α-SMA (alpha smooth muscle actin) | 生物学术语 | 14 | 2026-11-27 |
 | SMAD-binding element (SBE) | 生物学术语 | 1 | 2026-09-14 |
 | Smad2/3 phosphorylation | 生物学术语 | 1 | 2026-09-18 |
 | Smad3 | 生物学术语 | 1 | 2026-09-16 |
 | SMAD4 | 生物学术语 | 1 | 2026-09-14 |
+| soft-priming strategy | 实验技术与方法 | 1 | 2026-12-11 |
 | soft-tissue implant | 医学术语 | 1 | 2026-09-09 |
 | soluble Pd-l2 (programmed death-ligand 2) | 生物学术语 | 1 | 2026-11-18 |
 | SOX9 (SRY-box transcription factor 9) | 生物学术语 | 1 | 2026-11-04 |
@@ -909,7 +925,7 @@
 | sympathetic neuron | 生物学术语 | 1 | 2026-11-18 |
 | synergistic | 学术通用表达 | 3 | 2026-11-18 |
 | systemic lupus erythematosus (SLE) | 医学术语 | 1 | 2026-09-02 |
-| systemic sclerosis (SSc) | 医学术语 | 6 | 2026-12-09 |
+| systemic sclerosis (SSc) | 医学术语 | 7 | 2026-12-11 |
 | t-distributed stochastic neighbor embedding (t-SNE) | 实验技术与方法 | 1 | 2026-11-06 |
 | tamoxifen induction | 实验技术与方法 | 2 | 2026-10-07 |
 | tandem mass tag (TMT)-based acetylome profiling | 实验技术与方法 | 1 | 2026-09-14 |
@@ -958,12 +974,14 @@
 | truncated variant | 实验技术与方法 | 1 | 2026-11-13 |
 | TSA-seq | 实验技术与方法 | 1 | 2026-09-11 |
 | tubular atrophy | 医学术语 | 1 | 2026-09-02 |
+| α-tubulin K40 acetylation | 生物学术语 | 1 | 2026-11-11 |
 | tumor necrosis factor (TNF) signaling | 生物学术语 | 1 | 2026-11-13 |
 | tumour necrosis factor (TNF) superfamily cytokine | 生物学术语 | 1 | 2026-11-18 |
 | type 2 diabetes | 医学术语 | 1 | 2026-10-14 |
 | type 2 diabetes mellitus (T2DM) | 医学术语 | 1 | 2026-12-02 |
 | type I interferon signalling | 生物学术语 | 1 | 2026-11-18 |
 | type IV collagen | 生物学术语 | 1 | 2026-09-25 |
+| Tyr397 phosphorylation | 生物学术语 | 1 | 2026-12-11 |
 | UHRF1 (Ubiquitin-like with PHD and RING Finger domains 1) | 生物学术语 | 1 | 2026-10-14 |
 | UMAP | 实验技术与方法 | 3 | 2026-12-09 |
 | unbiased | 学术通用表达 | 2 | 2026-11-18 |
@@ -1009,10 +1027,10 @@
 | Xenium spatial transcriptomics | 实验技术与方法 | 2 | 2026-11-18 |
 | xenograft model | 实验技术与方法 | 2 | 2026-09-18 |
 | xenograft transplantation | 实验技术与方法 | 1 | 2026-10-14 |
+| YAP/Smad signaling | 生物学术语 | 1 | 2026-12-11 |
+| YAP/TAZ nuclear translocation | 生物学术语 | 1 | 2026-12-11 |
 | YAP/TAZ signaling | 生物学术语 | 3 | 2026-11-11 |
+| Yoda1 | 实验技术与方法 | 1 | 2026-12-11 |
 | Young's modulus | 实验技术与方法 | 1 | 2026-10-07 |
 | zeta potential | 实验技术与方法 | 1 | 2026-10-21 |
 | zyxin | 生物学术语 | 1 | 2026-11-27 |
-| α-SMA (alpha smooth muscle actin) | 生物学术语 | 14 | 2026-11-27 |
-| α-tubulin K40 acetylation | 生物学术语 | 1 | 2026-11-11 |
-| β1 integrin | 生物学术语 | 1 | 2026-09-09 |
