@@ -161,3 +161,13 @@
 - **标题**：Physical continuity at biomaterial-ECM interfaces is associated with reduced fibroblast activation and NF-κB signaling
   **DOI**：10.1016/j.biomaterials.2026.124402
   **期刊**：Biomaterials（2026-12，Epub 2026-06-21）
+
+## 2026-12-14
+
+- **标题**：Targeting PIEZO1-mediated mechanotransduction attenuates fibroblast activation and fibrosis in systemic sclerosis
+  **DOI**：10.1016/j.phrs.2026.109820
+  **期刊**：Pharmacological Research（2026-12-08）
+
+- **标题**：Transforming Growth Factor β1 Modulates Sex Differences in Cardiac Myofibroblast Activation on Hydrogel Biomaterials
+  **DOI**：10.1007/s12195-026-00923-z
+  **期刊**：Cellular and Molecular Bioengineering（2026-12，Epub 2026-06-22）
