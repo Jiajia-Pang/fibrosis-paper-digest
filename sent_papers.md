@@ -439,3 +439,17 @@
   **DOI**: 10.1038/s44161-026-00881-9
   **PMID**: 42806167
   **备注**: 原创研究，顶刊（Nature Portfolio旗下心血管专刊）。近1个月内未检索到在"成纤维细胞表观遗传调控"这一具体方向上同等契合的更新原创研究，放宽至约2.5个月前发表（此前从未推送过）的论文。综合运用单核RNA测序(snRNA-seq)+单核ATAC测序(snATAC-seq)+CUT&RUN染色质分析+心肌细胞特异性/心肌成纤维细胞特异性(Postn-MerCreMer)Sdhb基因敲除，直接证明琥珀酸脱氢酶(SDH)抑制通过代谢重编程驱动H3K4me3/H3K27me3组蛋白修饰重塑，使心肌成纤维细胞从促纤维化活化状态转向抗纤维化状态，与用户"表观遗传修饰"及"细胞分化"两大研究方向高度契合，其"代谢-表观遗传-细胞命运"分析框架及细胞类型特异性基因敲除实验设计对皮肤成纤维细胞机械记忆/表型漂移研究有方法学参考价值。已通过PMC获取完整全文(PMC13658034)及全部8张主图图注。
+
+## 2026-12-18
+
+- **标题**: Histone lactylation-driven HSP47 exacerbates pulmonary fibrosis by coupling the unfolded protein response to aberrant angiogenesis and fibroblast-myofibroblast transition
+  **期刊**: Apoptosis: An International Journal on Programmed Cell Death (2026-12-16, Epub 2026-12-16; Vol. 32, Issue 1)
+  **DOI**: 10.1007/s10495-026-02487-9
+  **PMID**: 43197293
+  **备注**: 原创研究，发表仅2天前。期刊不在用户优先清单内（Apoptosis，细胞死亡领域专科期刊），但方法学与机制高度契合：整合单细胞RNA测序+空间转录组学鉴定IPF肺组织中高促血管生成特征的成纤维细胞亚群，通过基因共表达网络分析+机器学习鉴定HSP47为调控枢纽，并揭示缺氧/高糖酵解微环境通过组蛋白H3K18乳酸化表观遗传上调HSP47、经IRE1α-XBP1s轴同时驱动成纤维细胞-肌成纤维细胞转化(FMT)及血管新生，与用户"表观遗传修饰"及"细胞分化"两大研究方向同时高度契合，其"代谢-组蛋白修饰-细胞分化"分析框架及单细胞+空间转录组联合定位功能性成纤维细胞亚群的方法学对用户研究有迁移价值。无PMC开放全文，机构网络亦无法访问doi.org及出版商页面（本环境网络策略不可解析），图表解读基于PubMed摘要推断，已在推送内容中明确标注。
+
+- **标题**: Strontium-90 Radiotherapy Suppresses Fibrosis by Attenuating the FAK-RhoA/ROCK-YAP/TAZ Mechanosignaling Axis in Hypertrophic Scars
+  **期刊**: The Journal of Biological Chemistry (2026-11-20, Epub 2026-11-20)
+  **DOI**: 10.1016/j.jbc.2026.113780
+  **PMID**: 43064194
+  **备注**: 原创研究，发表于近1个月内。期刊不在用户优先清单内（J Biol Chem，经典生化领域权威期刊），但机制与用户核心研究方向高度契合：通过原子力显微镜直接测量增生性瘢痕成纤维细胞自身刚度，结合原代细胞+兔耳模型及YAP/TAZ磷酸化突变体(5SA/4SA)回补等严格遗传学验证，证明Sr-90浅层放疗通过增强LATS1/2磷酸化并抑制FAK/Src-RhoA/ROCK-MLC2上游机械信号，阻断YAP/TAZ核转位与TEAD转录活性，从而降低细胞刚度、抑制促纤维化表型，与用户"基质硬度如何影响成纤维细胞"机械力学研究方向高度契合，其AFM测量细胞自身刚度+磷酸化突变体因果验证的实验设计对用户"机械记忆"分子机制研究具有直接方法学参考价值。无PMC开放全文，机构网络亦无法访问doi.org及出版商页面（本环境网络策略不可解析），图表解读基于PubMed摘要推断，已在推送内容中明确标注。
