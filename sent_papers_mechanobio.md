@@ -171,3 +171,13 @@
 - **标题**：Transforming Growth Factor β1 Modulates Sex Differences in Cardiac Myofibroblast Activation on Hydrogel Biomaterials
   **DOI**：10.1007/s12195-026-00923-z
   **期刊**：Cellular and Molecular Bioengineering（2026-12，Epub 2026-06-22）
+
+## 2026-12-21
+
+- **标题**：Investigation of profibrotic factors in the microenvironment of idiopathic pulmonary fibrosis using multiphoton fabricated orthogonal image-based models of the extracellular matrix
+  **DOI**：10.1016/j.actbio.2026.12.037
+  **期刊**：Acta Biomaterialia（2026-12-16）
+
+- **标题**：Nuclear confinement from matrix stiffness drives epigenomic reprogramming of gingival fibroblasts
+  **DOI**：10.64898/2026.05.27.728299
+  **期刊**：bioRxiv（预印本，尚未经同行评审，2026-11-23）
