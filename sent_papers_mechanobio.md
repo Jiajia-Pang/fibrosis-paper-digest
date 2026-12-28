@@ -181,3 +181,13 @@
 - **标题**：Nuclear confinement from matrix stiffness drives epigenomic reprogramming of gingival fibroblasts
   **DOI**：10.64898/2026.05.27.728299
   **期刊**：bioRxiv（预印本，尚未经同行评审，2026-11-23）
+
+## 2026-12-28
+
+- **标题**：Progressive matrix stiffening of tyramine-modified silk fibroin hydrogels governs stage-specific pulmonary fibroblast activation
+  **DOI**：10.1016/j.biomaterials.2026.124850
+  **期刊**：Biomaterials（2026-12-16）
+
+- **标题**：A novel FRET-force biosensor for nucleoporin gp210 reveals that the nuclear pore complex experiences mechanical tension
+  **DOI**：10.1016/j.bpj.2026.10.029
+  **期刊**：Biophysical Journal（2026-12-01，Epub 2026-10-30）
